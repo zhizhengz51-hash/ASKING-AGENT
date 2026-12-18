@@ -1,0 +1,101 @@
+
+[
+    {
+        "id": "Q001",
+        "category": "definition",
+        "question": "什么是工程招投标？",
+        "expected_chapters": [1]
+    },
+    {
+        "id": "Q002",
+        "category": "comparison",
+        "question": "公开招标和邀请招标有什么区别？",
+        "expected_chapters": [1, 2]
+    },
+    {
+        "id": "Q003",
+        "category": "enumeration",
+        "question": "工程索赔成立的条件有哪些？",
+        "expected_chapters": [9],
+        "expected_keywords": [
+            "实际",
+            "过失",
+            "风险",
+            "时限",
+            "书面"
+        ],
+        "expected_page": 226
+    },
+    {
+        "id": "Q004",
+        "category": "application",
+        "question": "如果承包商自身原因导致工期延误，可以提出索赔吗？",
+        "expected_chapters": [7, 9]
+    },
+    {
+        "id": "Q005",
+        "category": "definition",
+        "question": "什么是投标保证金？",
+        "expected_chapters": [2, 3]
+    },
+    {
+        "id": "Q006",
+        "category": "procedure",
+        "question": "建设工程招标的基本程序是什么？",
+        "expected_chapters": [2]
+    },
+    {
+        "id": "Q007",
+        "category": "comparison",
+        "question": "资格预审和资格后审有什么区别？",
+        "expected_chapters": [2]
+    },
+    {
+        "id": "Q008",
+        "category": "enumeration",
+        "question": "评标的方法有哪些？",
+        "expected_chapters": [4]
+    },
+    {
+        "id": "Q009",
+        "category": "definition",
+        "question": "什么是建设工程施工合同？",
+        "expected_chapters": [7]
+    },
+    {
+        "id": "Q010",
+        "category": "procedure",
+        "question": "工程索赔的基本程序是什么？",
+        "expected_chapters": [9]
+    },
+    {
+        "id": "Q011",
+        "category": "comparison",
+        "question": "工期索赔和费用索赔有什么区别？",
+        "expected_chapters": [9]
+    },
+    {
+        "id": "Q012",
+        "category": "chapter_summary",
+        "question": "帮我梳理第七章的全部重点知识。",
+        "expected_chapters": [7]
+    },
+    {
+        "id": "Q013",
+        "category": "chapter_summary",
+        "question": "总结第二章的主要知识点，形成期末复习提纲。",
+        "expected_chapters": [2]
+    },
+    {
+        "id": "Q014",
+        "category": "out_of_scope",
+        "question": "如何使用Python训练YOLO目标检测模型？",
+        "expected_chapters": []
+    },
+    {
+        "id": "Q015",
+        "category": "out_of_scope",
+        "question": "请介绍量子计算机的工作原理。",
+        "expected_chapters": []
+    }
+]

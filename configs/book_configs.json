@@ -1,0 +1,71 @@
+
+{
+    "课本_88b6ed09f38e": {
+        "book_name": "工程招投标与合同管理",
+        "course_name": "招投标与合同管理",
+        "edition": "第2版",
+        "author": "沈中友",
+        "publication_year": 2021,
+        "page_offset": 9,
+        "toc_start": 6,
+        "toc_end": 9,
+        "body_start": 10,
+        "body_end": 284,
+        "appendix_start": 285,
+        "appendix_end": 344,
+        "reference_start": 345,
+        "reference_end": 345,
+        "chapters": [
+            {
+                "number": 1,
+                "title": "工程招投标概述",
+                "pdf_page": 10
+            },
+            {
+                "number": 2,
+                "title": "建设工程招标",
+                "pdf_page": 33
+            },
+            {
+                "number": 3,
+                "title": "建设工程投标",
+                "pdf_page": 67
+            },
+            {
+                "number": 4,
+                "title": "开标、评标与定标",
+                "pdf_page": 93
+            },
+            {
+                "number": 5,
+                "title": "工程招投标案例分析",
+                "pdf_page": 117
+            },
+            {
+                "number": 6,
+                "title": "工程合同管理概述",
+                "pdf_page": 141
+            },
+            {
+                "number": 7,
+                "title": "建设工程施工合同管理",
+                "pdf_page": 157
+            },
+            {
+                "number": 8,
+                "title": "工程建设相关合同管理",
+                "pdf_page": 200
+            },
+            {
+                "number": 9,
+                "title": "工程索赔与争执解决",
+                "pdf_page": 228
+            },
+            {
+                "number": 10,
+                "title": "工程合同管理案例分析",
+                "pdf_page": 261
+            }
+        ]
+    }
+}
